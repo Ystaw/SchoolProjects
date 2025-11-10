@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hppav\\source\\repos\\labris\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\students.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\students.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\students.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\students.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\studentsadd.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\studentsadd.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\courses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\courses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\courses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\courses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\students.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\students.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\studentsadd.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\studentsadd.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\studentsadd.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\studentsadd.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\courses.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\courses.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\about.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\about.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|c:\\users\\hppav\\source\\repos\\labris\\labris\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{99319922-7FB8-4036-8197-2A9109D5C1E3}|labris\\labris.csproj|solutionrelative:labris\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "labris\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Default.aspx.cs",
+              "RelativeToolTip": "labris\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:08:48.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Default.aspx",
+              "RelativeDocumentMoniker": "labris\\Default.aspx",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Default.aspx",
+              "RelativeToolTip": "labris\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-10T20:08:36.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Model1.edmx",
+              "RelativeDocumentMoniker": "labris\\Model1.edmx",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "labris\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-10T20:01:19.393Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentsAdd.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\StudentsAdd.aspx.cs",
+              "RelativeDocumentMoniker": "labris\\StudentsAdd.aspx.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\StudentsAdd.aspx.cs",
+              "RelativeToolTip": "labris\\StudentsAdd.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:49:09.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Students.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Students.aspx.cs",
+              "RelativeDocumentMoniker": "labris\\Students.aspx.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Students.aspx.cs",
+              "RelativeToolTip": "labris\\Students.aspx.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAkwEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:48:11.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Courses.aspx",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Courses.aspx",
+              "RelativeDocumentMoniker": "labris\\Courses.aspx",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Courses.aspx",
+              "RelativeToolTip": "labris\\Courses.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-10T19:24:23.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Courses.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Courses.aspx.cs",
+              "RelativeDocumentMoniker": "labris\\Courses.aspx.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Courses.aspx.cs",
+              "RelativeToolTip": "labris\\Courses.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:26:14.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Students.aspx",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Students.aspx",
+              "RelativeDocumentMoniker": "labris\\Students.aspx",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Students.aspx",
+              "RelativeToolTip": "labris\\Students.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-10T19:33:59.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Students.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Students.aspx.designer.cs",
+              "RelativeDocumentMoniker": "labris\\Students.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Students.aspx.designer.cs",
+              "RelativeToolTip": "labris\\Students.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:48:17.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentsAdd.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\StudentsAdd.aspx.designer.cs",
+              "RelativeDocumentMoniker": "labris\\StudentsAdd.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\StudentsAdd.aspx.designer.cs",
+              "RelativeToolTip": "labris\\StudentsAdd.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:49:22.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentsAdd.aspx",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\StudentsAdd.aspx",
+              "RelativeDocumentMoniker": "labris\\StudentsAdd.aspx",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\StudentsAdd.aspx",
+              "RelativeToolTip": "labris\\StudentsAdd.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-10T19:35:18.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\About.aspx.cs",
+              "RelativeDocumentMoniker": "labris\\About.aspx.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\About.aspx.cs",
+              "RelativeToolTip": "labris\\About.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:29:56.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\About.aspx",
+              "RelativeDocumentMoniker": "labris\\About.aspx",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\About.aspx",
+              "RelativeToolTip": "labris\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-10T19:29:53.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Courses.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Courses.aspx.designer.cs",
+              "RelativeDocumentMoniker": "labris\\Courses.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Courses.aspx.designer.cs",
+              "RelativeToolTip": "labris\\Courses.aspx.designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvyMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:27:20.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Site.Master",
+              "RelativeDocumentMoniker": "labris\\Site.Master",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\Site.Master",
+              "RelativeToolTip": "labris\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-10T19:16:13.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "About.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\About.aspx.designer.cs",
+              "RelativeDocumentMoniker": "labris\\About.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\hppav\\source\\repos\\labris\\labris\\About.aspx.designer.cs",
+              "RelativeToolTip": "labris\\About.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:29:59.479Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
